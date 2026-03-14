@@ -1,0 +1,441 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Bean Brothers Company | Rewari</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+--maroon:#5d252a;
+--cream:#f9f1e6;
+--neon-blue:#4287f5;
+--dark-bg:#0e0e0e;
+--wood-dark:#1a1410;
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+font-family:Poppins;
+background:var(--dark-bg);
+color:white;
+scroll-behavior:smooth;
+}
+
+/* NAVIGATION */
+
+nav{
+background:black;
+padding:15px;
+position:fixed;
+width:100%;
+top:0;
+z-index:1000;
+text-align:center;
+border-bottom:2px solid var(--maroon);
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:0 15px;
+font-weight:bold;
+letter-spacing:1px;
+}
+
+nav a:hover{color:var(--neon-blue)}
+
+/* HERO */
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+text-align:center;
+background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+repeating-linear-gradient(0deg,var(--wood-dark) 0px,var(--wood-dark) 50px,#261e18 51px);
+}
+
+.logo-glow{
+width:260px;
+height:260px;
+border-radius:50%;
+background:#050505;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+box-shadow:0 0 50px rgba(66,135,245,.5);
+margin-bottom:20px;
+}
+
+.logo-glow h2{
+font-family:Oswald;
+color:#89b4ff;
+margin:0;
+}
+
+.logo-glow h1{
+font-family:Oswald;
+font-size:50px;
+color:#89b4ff;
+text-shadow:0 0 15px var(--neon-blue);
+margin:0;
+}
+
+.motto{
+font-style:italic;
+color:#ccc;
+}
+
+/* COFFEE CUP ANIMATION */
+
+.cup{
+margin-top:30px;
+position:relative;
+width:120px;
+height:80px;
+border:5px solid white;
+border-radius:0 0 60px 60px;
+}
+
+.handle{
+position:absolute;
+right:-30px;
+top:10px;
+width:30px;
+height:40px;
+border:5px solid white;
+border-left:none;
+border-radius:0 30px 30px 0;
+}
+
+.steam span{
+position:absolute;
+width:8px;
+height:40px;
+background:white;
+top:-40px;
+border-radius:20px;
+animation:steam 3s infinite;
+opacity:.5;
+}
+
+.steam span:nth-child(2){left:20px;animation-delay:.5s}
+.steam span:nth-child(3){left:40px;animation-delay:1s}
+
+@keyframes steam{
+0%{transform:translateY(0);opacity:0}
+50%{opacity:.8}
+100%{transform:translateY(-60px);opacity:0}
+}
+
+/* SECTION */
+
+.section{
+padding:80px 20px;
+max-width:1200px;
+margin:auto;
+text-align:center;
+}
+
+h2{
+font-family:Oswald;
+letter-spacing:3px;
+margin-bottom:40px;
+}
+
+/* IMAGE SLIDER */
+
+.slider{
+width:100%;
+overflow:hidden;
+}
+
+.slide-track{
+display:flex;
+animation:scroll 25s linear infinite;
+}
+
+.slide-track img{
+width:300px;
+height:200px;
+object-fit:cover;
+margin:10px;
+border-radius:10px;
+}
+
+@keyframes scroll{
+0%{transform:translateX(0)}
+100%{transform:translateX(-1000px)}
+}
+
+/* GALLERY */
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+height:220px;
+object-fit:cover;
+border-radius:10px;
+transition:.4s;
+}
+
+.gallery img:hover{
+transform:scale(1.08);
+box-shadow:0 0 20px var(--neon-blue);
+}
+
+/* MENU */
+
+.menu-container{
+display:flex;
+flex-wrap:wrap;
+gap:40px;
+text-align:left;
+}
+
+.menu-col{
+flex:1;
+min-width:280px;
+}
+
+.cat-head{
+background:var(--maroon);
+padding:10px 20px;
+display:inline-block;
+border-radius:20px;
+margin-bottom:10px;
+}
+
+.menu-item{
+display:flex;
+justify-content:space-between;
+margin-bottom:8px;
+border-bottom:1px dotted #999;
+}
+
+/* REVIEWS */
+
+.review{
+background:#1b1b1b;
+padding:20px;
+border-radius:10px;
+margin-bottom:15px;
+}
+
+/* CONTACT */
+
+iframe{
+width:100%;
+height:300px;
+border:0;
+margin-top:20px;
+}
+
+/* FOOTER */
+
+footer{
+background:var(--maroon);
+text-align:center;
+padding:30px;
+margin-top:40px;
+}
+
+/* WHATSAPP BUTTON */
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px 18px;
+border-radius:50%;
+font-size:22px;
+text-decoration:none;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#menu">Menu</a>
+<a href="#gallery">Gallery</a>
+<a href="#reviews">Reviews</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<!-- HERO -->
+
+<section id="home" class="hero">
+
+<div class="logo-glow">
+<h2>BEAN</h2>
+<h1>BROTHERS</h1>
+<h2>COMPANY</h2>
+</div>
+
+<p class="motto">"After One Coffee You Fly"</p>
+
+<!-- coffee animation -->
+
+<div class="cup">
+<div class="steam">
+<span></span>
+<span></span>
+<span></span>
+</div>
+<div class="handle"></div>
+</div>
+
+</section>
+
+<!-- SLIDING FOOD -->
+
+<section class="section">
+
+<h2>OUR SPECIALS</h2>
+
+<div class="slider">
+<div class="slide-track">
+
+<img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93">
+<img src="https://images.unsplash.com/photo-1511920170033-f8396924c348">
+<img src="https://images.unsplash.com/photo-1521305916504-4a1121188589">
+<img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085">
+<img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187">
+
+</div>
+</div>
+
+</section>
+
+<!-- MENU -->
+
+<section id="menu" class="section">
+
+<h2>THE MENU</h2>
+
+<div class="menu-container">
+
+<div class="menu-col">
+
+<div class="cat-head">BURGER</div>
+<div class="menu-item"><span>Aloo Tikki Burger</span><span>50/-</span></div>
+<div class="menu-item"><span>Paneer Burger</span><span>80/-</span></div>
+<div class="menu-item"><span>Pizza Burger</span><span>110/-</span></div>
+
+<div class="cat-head" style="margin-top:20px;">COFFEE</div>
+<div class="menu-item"><span>Hot Coffee</span><span>30/-</span></div>
+<div class="menu-item"><span>Cold Coffee</span><span>110/-</span></div>
+<div class="menu-item"><span>Chocolate Cold Coffee</span><span>120/-</span></div>
+
+</div>
+
+<div class="menu-col">
+
+<div class="cat-head">PIZZA</div>
+<div class="menu-item"><span>Normal Pizza</span><span>120/-</span></div>
+<div class="menu-item"><span>Paneer Pizza</span><span>180/-</span></div>
+<div class="menu-item"><span>Special Pizza</span><span>250/-</span></div>
+
+<div class="cat-head" style="margin-top:20px;">SHAKE</div>
+<div class="menu-item"><span>Oreo Shake</span><span>100/-</span></div>
+<div class="menu-item"><span>Chocolate Shake</span><span>120/-</span></div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- GALLERY -->
+
+<section id="gallery" class="section">
+
+<h2>OUR SPACE</h2>
+
+<div class="gallery">
+
+<img src="image_3.jpg">
+<img src="image_6.jpg">
+<img src="image_7.jpg">
+<img src="image_8.jpg">
+<img src="image_9.jpg">
+<img src="image_4.jpg">
+
+</div>
+
+</section>
+
+<!-- REVIEWS -->
+
+<section id="reviews" class="section">
+
+<h2>CUSTOMER REVIEWS</h2>
+
+<div class="review">⭐⭐⭐⭐⭐ Amazing coffee and ambience!</div>
+<div class="review">⭐⭐⭐⭐ Best cold coffee in Rewari.</div>
+<div class="review">⭐⭐⭐⭐⭐ Friendly staff and great service.</div>
+<div class="review">⭐⭐⭐⭐ Perfect place to hangout.</div>
+<div class="review">⭐⭐⭐⭐⭐ Loved the Oreo shake.</div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section id="about" class="section">
+
+<h2>ABOUT US</h2>
+
+<p>
+Bean Brothers Company is a modern coffee café located in Rewari.
+Our goal is to bring premium coffee experience with relaxing
+ambience, modern interiors, and delicious snacks.
+</p>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact" class="section">
+
+<h2>CONTACT</h2>
+
+<p>📍 Location: 5JQ9+F9Q, Old Ct Rd, Model Town, Rewari</p>
+
+<p>🕒 Open: 10 AM – 10 PM</p>
+
+<p>📞 Phone: 8708553717</p>
+
+<iframe src="https://maps.google.com/maps?q=5JQ9+F9Q%20Rewari&t=&z=15&ie=UTF8&iwloc=&output=embed"></iframe>
+
+</section>
+
+<footer>
+
+BEAN BROTHERS COMPANY • REWARI
+
+</footer>
+
+<a class="whatsapp" href="https://wa.me/918708553717">💬</a>
+
+</body>
+</html>
